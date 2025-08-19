@@ -1,0 +1,143 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="AutoImportSettings">
+    <option name="autoReloadType" value="SELECTIVE" />
+  </component>
+  <component name="ChangeListManager">
+    <list default="true" id="914182c0-05f0-47e4-811e-bd41875c4287" name="Changes" comment="">
+      <change afterPath="$PROJECT_DIR$/.gitignore" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/encodings.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/misc.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/vcs.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/common/pom.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/common/src/main/java/org/jithin/common/kafka/event/OrderCancelledEvent.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/common/src/main/java/org/jithin/common/kafka/event/OrderConfirmedEvent.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/common/src/main/java/org/jithin/common/kafka/event/OrderCreateEvent.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/common/src/main/java/org/jithin/common/kafka/event/OrderPlacedEvent.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/common/src/main/java/org/jithin/common/kafka/event/PaymentProcessedEvent.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/inventory-service/pom.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/inventory-service/src/main/java/org/jithin/inventory/InventoryApplication.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/inventory-service/src/main/java/org/jithin/inventory/core/application/port/StockService.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/inventory-service/src/main/java/org/jithin/inventory/core/application/service/StockServiceImpl.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/inventory-service/src/main/java/org/jithin/inventory/core/domain/model/Stock.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/inventory-service/src/main/java/org/jithin/inventory/core/domain/port/StockRepository.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/inventory-service/src/main/java/org/jithin/inventory/infrastructure/messaging/OrderEventsListener.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/inventory-service/src/main/java/org/jithin/inventory/infrastructure/persistence/StockEntity.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/inventory-service/src/main/java/org/jithin/inventory/infrastructure/persistence/StockJpaRepository.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/inventory-service/src/main/java/org/jithin/inventory/infrastructure/persistence/StockMapper.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/inventory-service/src/main/java/org/jithin/inventory/infrastructure/persistence/StockRepositoryImpl.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/inventory-service/src/main/resources/application.properties" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/order-management/pom.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/order-management/src/main/java/org/jithin/order/OrderManagementApplication.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/order-management/src/main/java/org/jithin/order/command/api/command/CancelOrderCommand.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/order-management/src/main/java/org/jithin/order/command/api/command/ConfirmOrderCommand.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/order-management/src/main/java/org/jithin/order/command/api/command/PlaceOrderCommand.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/order-management/src/main/java/org/jithin/order/command/api/command/ProcessPaymentCommand.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/order-management/src/main/java/org/jithin/order/command/api/command/model/OrderAggregate.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/order-management/src/main/java/org/jithin/order/command/controller/OrderCommandController.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/order-management/src/main/java/org/jithin/order/command/controller/PlaceOrderRequest.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/order-management/src/main/java/org/jithin/order/query/api/projection/OrderSummary.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/order-management/src/main/java/org/jithin/order/query/api/projection/OrderSummaryProjection.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/order-management/src/main/java/org/jithin/order/query/api/projection/OrderSummaryRepository.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/order-management/src/main/java/org/jithin/order/query/api/query/FindOrderQuery.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/order-management/src/main/java/org/jithin/order/query/controller/OrderQueryController.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/order-management/src/main/java/org/jithin/order/saga/OrderManagementSaga.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/pom.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/product-catalogue-service/pom.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/product-catalogue-service/src/main/java/org/jithin/product/catalogue/ProductCatalogueServiceApplication.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/product-catalogue-service/src/main/java/org/jithin/product/catalogue/core/application/port/ProductService.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/product-catalogue-service/src/main/java/org/jithin/product/catalogue/core/application/service/ProductServiceImpl.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/product-catalogue-service/src/main/java/org/jithin/product/catalogue/core/domain/models/Product.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/product-catalogue-service/src/main/java/org/jithin/product/catalogue/core/domain/port/ProductRepository.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/product-catalogue-service/src/main/java/org/jithin/product/catalogue/infrastructure/persistence/ProductEntity.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/product-catalogue-service/src/main/java/org/jithin/product/catalogue/infrastructure/persistence/ProductJpaRepository.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/product-catalogue-service/src/main/java/org/jithin/product/catalogue/infrastructure/persistence/ProductRepositoryImpl.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/product-catalogue-service/src/main/java/org/jithin/product/catalogue/infrastructure/persistence/ProductToProductEntityMapper.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/product-catalogue-service/src/main/java/org/jithin/product/catalogue/infrastructure/web/CreateProductRecord.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/product-catalogue-service/src/main/java/org/jithin/product/catalogue/infrastructure/web/ProductController.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/product-catalogue-service/src/main/java/org/jithin/product/catalogue/infrastructure/web/ProductResponse.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/product-catalogue-service/src/main/resources/application.properties" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/product-catalogue-service/src/main/resources/db/migrations/V1__create_product_table.sql" afterDir="false" />
+    </list>
+    <option name="SHOW_DIALOG" value="false" />
+    <option name="HIGHLIGHT_CONFLICTS" value="true" />
+    <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
+    <option name="LAST_RESOLUTION" value="IGNORE" />
+  </component>
+  <component name="FileTemplateManagerImpl">
+    <option name="RECENT_TEMPLATES">
+      <list>
+        <option value="Interface" />
+        <option value="Record" />
+        <option value="Class" />
+      </list>
+    </option>
+  </component>
+  <component name="Git.Settings">
+    <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
+  </component>
+  <component name="ProjectColorInfo">{
+  &quot;associatedIndex&quot;: 1
+}</component>
+  <component name="ProjectId" id="31Rdu2yMDGDsjOp7HBTQ7KrBSqf" />
+  <component name="ProjectLevelVcsManager" settingsEditedManually="true" />
+  <component name="ProjectViewState">
+    <option name="autoscrollFromSource" value="true" />
+    <option name="hideEmptyMiddlePackages" value="true" />
+    <option name="showLibraryContents" value="true" />
+  </component>
+  <component name="PropertiesComponent">{
+  &quot;keyToString&quot;: {
+    &quot;Application.ProductCatalogueServiceApplication.executor&quot;: &quot;Run&quot;,
+    &quot;RunOnceActivity.OpenProjectViewOnStart&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.ShowReadmeOnStart&quot;: &quot;true&quot;,
+    &quot;git-widget-placeholder&quot;: &quot;main&quot;,
+    &quot;jdk.selected.JAVA_MODULE&quot;: &quot;corretto-21&quot;,
+    &quot;kotlin-language-version-configured&quot;: &quot;true&quot;,
+    &quot;project.structure.last.edited&quot;: &quot;Project&quot;,
+    &quot;project.structure.proportion&quot;: &quot;0.0&quot;,
+    &quot;project.structure.side.proportion&quot;: &quot;0.0&quot;
+  }
+}</component>
+  <component name="RecentsManager">
+    <key name="CreateClassDialog.RecentsKey">
+      <recent name="org.jithin.inventory.infrastructure.persistence" />
+    </key>
+    <key name="CopyClassDialog.RECENTS_KEY">
+      <recent name="org.jithin.order.command.api.event" />
+      <recent name="org.jithin.order.command.api.command" />
+    </key>
+  </component>
+  <component name="RunManager">
+    <configuration name="ProductCatalogueServiceApplication" type="Application" factoryName="Application" temporary="true" nameIsGenerated="true">
+      <option name="MAIN_CLASS_NAME" value="org.jithin.product.catalogue.ProductCatalogueServiceApplication" />
+      <module name="product-catalogue-service" />
+      <extension name="coverage">
+        <pattern>
+          <option name="PATTERN" value="org.jithin.product.catalogue.*" />
+          <option name="ENABLED" value="true" />
+        </pattern>
+      </extension>
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <recent_temporary>
+      <list>
+        <item itemvalue="Application.ProductCatalogueServiceApplication" />
+      </list>
+    </recent_temporary>
+  </component>
+  <component name="SpellCheckerSettings" RuntimeDictionaries="0" Folders="0" CustomDictionaries="0" DefaultDictionary="application-level" UseSingleDictionary="true" transferred="true" />
+  <component name="TaskManager">
+    <task active="true" id="Default" summary="Default task">
+      <changelist id="914182c0-05f0-47e4-811e-bd41875c4287" name="Changes" comment="" />
+      <created>1755491038055</created>
+      <option name="number" value="Default" />
+      <option name="presentableId" value="Default" />
+      <updated>1755491038055</updated>
+    </task>
+    <servers />
+  </component>
+</project>
